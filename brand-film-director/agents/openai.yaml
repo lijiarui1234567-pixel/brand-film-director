@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌宣传片导演"
+  short_description: "真实素材、创意动效、连续运镜与配乐的宣传片制作工作流"
+  default_prompt: "使用 $brand-film-director，从新素材和品牌目标出发，设计并制作具有连贯叙事的宣传片，先验证关键转场，再渲染并检查成片。"
